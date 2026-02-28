@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="form-section">
+      <h2>Karta Ma'lumotlari</h2>
+      
+      <input type="text" id="name" placeholder="Ism">
+      <input type="text" id="surname" placeholder="Familiya">
+      <input type="text" id="job" placeholder="Kasbingiz">
+      <textarea id="bio" placeholder="Qisqacha bio"></textarea>
+      <input type="file" id="imageInput" accept="image/*">
+
+      <button onclick="generateCard()">Karta Yaratish</button>
+    </div>
+
+    <div class="preview-section">
+      <div class="card" id="card">
+        <img src="https://via.placeholder.com/150" id="cardImage">
+        <h3 id="cardName">Ism Familiya</h3>
+        <p class="job" id="cardJob">Kasb</p>
+        <p class="bio" id="cardBio">Bu yerda bio chiqadi...</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
